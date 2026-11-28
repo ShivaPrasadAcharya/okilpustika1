@@ -1,4 +1,135 @@
 window.RAYA_INDEX = {
-  "generatedAt": "2026-11-21T14:51:06.764082+00:00",
-  "files": []
+  "generatedAt": "2026-11-28T08:54:04.845025+00:00",
+  "files": [
+    {
+      "path": "Files/docs/contract_CAAN_Oriental_Hotel_TIA.docx",
+      "folder": "docs",
+      "name": "contract_CAAN_Oriental_Hotel_TIA.docx",
+      "extension": "docx",
+      "size": 18300,
+      "updatedAt": "2026-11-28T14:38:44+05:45",
+      "uploadedAt": "2026-11-28T14:38:44+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/docs/तबला_AI.docx",
+      "folder": "docs",
+      "name": "तबला_AI.docx",
+      "extension": "docx",
+      "size": 46617,
+      "updatedAt": "2026-11-28T14:38:44+05:45",
+      "uploadedAt": "2026-11-28T14:38:44+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/docs/तबला_विप्लब.docx",
+      "folder": "docs",
+      "name": "तबला_विप्लब.docx",
+      "extension": "docx",
+      "size": 44771,
+      "updatedAt": "2026-11-28T14:38:44+05:45",
+      "uploadedAt": "2026-11-28T14:38:44+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/docs/बैनाबट्टा.bainabatta.template.txt",
+      "folder": "docs",
+      "name": "बैनाबट्टा.bainabatta.template.txt",
+      "extension": "txt",
+      "size": 5557,
+      "updatedAt": "2026-11-28T14:38:44+05:45",
+      "uploadedAt": "2026-11-28T14:38:44+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/images/dn118.20830716.सवारीअङ्गभङ्ग(x).cover.jpg",
+      "folder": "images",
+      "name": "dn118.20830716.सवारीअङ्गभङ्ग(x).cover.jpg",
+      "extension": "jpg",
+      "size": 1199825,
+      "updatedAt": "2026-11-28T14:38:44+05:45",
+      "uploadedAt": "2026-11-28T14:38:44+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/images/dn118.20830716.सवारीअङ्गभङ्ग(x).raya.jpg",
+      "folder": "images",
+      "name": "dn118.20830716.सवारीअङ्गभङ्ग(x).raya.jpg",
+      "extension": "jpg",
+      "size": 527928,
+      "updatedAt": "2026-11-28T14:38:44+05:45",
+      "uploadedAt": "2026-11-28T14:38:44+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/pdf/20830322.न्यायिक समितिको निर्णय उपरको पुनरावेदनपत्र.pdf",
+      "folder": "pdf",
+      "name": "20830322.न्यायिक समितिको निर्णय उपरको पुनरावेदनपत्र.pdf",
+      "extension": "pdf",
+      "size": 5057489,
+      "updatedAt": "2026-11-28T14:38:44+05:45",
+      "uploadedAt": "2026-11-28T14:38:44+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/pdf/contract_CAAN_Oriental_Hotel_TIA.pdf",
+      "folder": "pdf",
+      "name": "contract_CAAN_Oriental_Hotel_TIA.pdf",
+      "extension": "pdf",
+      "size": 17227336,
+      "updatedAt": "2026-11-28T14:38:44+05:45",
+      "uploadedAt": "2026-11-28T14:38:44+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/pdf/hirepurchase_हायरपर्चेज_firad.pdf",
+      "folder": "pdf",
+      "name": "hirepurchase_हायरपर्चेज_firad.pdf",
+      "extension": "pdf",
+      "size": 4241555,
+      "updatedAt": "2026-11-28T14:38:44+05:45",
+      "uploadedAt": "2026-11-28T14:38:44+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/pdf/jail2bail_application.pdf",
+      "folder": "pdf",
+      "name": "jail2bail_application.pdf",
+      "extension": "pdf",
+      "size": 8610817,
+      "updatedAt": "2026-11-28T14:38:44+05:45",
+      "uploadedAt": "2026-11-28T14:38:44+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/pdf/तबला_AI.pdf",
+      "folder": "pdf",
+      "name": "तबला_AI.pdf",
+      "extension": "pdf",
+      "size": 615935,
+      "updatedAt": "2026-11-28T14:38:44+05:45",
+      "uploadedAt": "2026-11-28T14:38:44+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/pdf/तबला_विप्लब.pdf",
+      "folder": "pdf",
+      "name": "तबला_विप्लब.pdf",
+      "extension": "pdf",
+      "size": 789266,
+      "updatedAt": "2026-11-28T14:38:44+05:45",
+      "uploadedAt": "2026-11-28T14:38:44+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/pdf/बैनाबट्टा.bainabatta.template.pdf",
+      "folder": "pdf",
+      "name": "बैनाबट्टा.bainabatta.template.pdf",
+      "extension": "pdf",
+      "size": 544222,
+      "updatedAt": "2026-11-28T14:38:44+05:45",
+      "uploadedAt": "2026-11-28T14:38:44+05:45",
+      "remarks": ""
+    }
+  ]
 };
