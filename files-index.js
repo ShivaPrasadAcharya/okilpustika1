@@ -1,5 +1,5 @@
 window.RAYA_INDEX = {
-  "generatedAt": "2026-11-28T09:26:49.218815+00:00",
+  "generatedAt": "2026-11-28T09:37:20.392815+00:00",
   "files": [
     {
       "path": "Files/docs/contract_CAAN_Oriental_Hotel_TIA.docx",
@@ -59,6 +59,16 @@ window.RAYA_INDEX = {
       "size": 527928,
       "updatedAt": "2026-11-28T14:38:44+05:45",
       "uploadedAt": "2026-11-28T14:38:44+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/images/प्रमाण लगाई पाउँ-म्याद समाप्त पछिको प्रतिउत्तरपत्र.jpg",
+      "folder": "images",
+      "name": "प्रमाण लगाई पाउँ-म्याद समाप्त पछिको प्रतिउत्तरपत्र.jpg",
+      "extension": "jpg",
+      "size": 840720,
+      "updatedAt": "2026-11-28T15:22:09+05:45",
+      "uploadedAt": "2026-11-28T15:22:09+05:45",
       "remarks": ""
     },
     {
