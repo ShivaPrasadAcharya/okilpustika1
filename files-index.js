@@ -1,5 +1,5 @@
 window.RAYA_INDEX = {
-  "generatedAt": "2026-11-28T08:54:04.845025+00:00",
+  "generatedAt": "2026-11-28T09:26:49.218815+00:00",
   "files": [
     {
       "path": "Files/docs/contract_CAAN_Oriental_Hotel_TIA.docx",
@@ -59,6 +59,16 @@ window.RAYA_INDEX = {
       "size": 527928,
       "updatedAt": "2026-11-28T14:38:44+05:45",
       "uploadedAt": "2026-11-28T14:38:44+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/images/लेखनदासबाट-सम्बन्धविच्छेद कागज.jpg",
+      "folder": "images",
+      "name": "लेखनदासबाट-सम्बन्धविच्छेद कागज.jpg",
+      "extension": "jpg",
+      "size": 423546,
+      "updatedAt": "2026-11-28T15:11:38+05:45",
+      "uploadedAt": "2026-11-28T15:11:38+05:45",
       "remarks": ""
     },
     {
