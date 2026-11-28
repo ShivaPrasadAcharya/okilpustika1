@@ -1,5 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="15" fill="#2459d3"/>
-  <path d="M9 17h9a5 5 0 0 1 5 5v23a6 6 0 0 0-6-3H9V17Zm14 5a5 5 0 0 1 5-5h9v25h-9a6 6 0 0 0-6 3" fill="none" stroke="white" stroke-width="2.8" stroke-linejoin="round"/>
-  <text x="48" y="33" fill="white" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="bold" text-anchor="middle" dominant-baseline="central">1</text>
+  <title>Black advocate's coat and digit 1</title>
+  <rect width="64" height="64" rx="10" fill="#fff"/>
+
+  <!-- Black coat with sloping shoulders and a split hem -->
+  <path fill="#111" d="M15 9l6 4 6-4 11 7 4 21-7 2-3-12 1 27H23l-2-7-2 7H9l1-27-3 12-6-2 4-21z"/>
+
+  <!-- White collar and advocate's neck bands -->
+  <path fill="#fff" d="M15 11l6 4-4 5-4-7zm12 0l2 2-4 7-4-5z"/>
+  <path fill="#fff" d="M18 19h3l-1 11h-4zm4 0h3l2 11h-4z"/>
+
+  <!-- Digit 1 drawn as a path for legibility at tab size -->
+  <path fill="#111" d="M44 22l9-7h5v32h5v6H44v-6h6V25l-6 4z"/>
 </svg>
