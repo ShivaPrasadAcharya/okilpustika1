@@ -1,5 +1,5 @@
 window.RAYA_INDEX = {
-  "generatedAt": "2026-11-28T09:37:20.392815+00:00",
+  "generatedAt": "2026-12-02T15:40:57.029004+00:00",
   "files": [
     {
       "path": "Files/docs/contract_CAAN_Oriental_Hotel_TIA.docx",
@@ -39,6 +39,26 @@ window.RAYA_INDEX = {
       "size": 5557,
       "updatedAt": "2026-11-28T14:38:44+05:45",
       "uploadedAt": "2026-11-28T14:38:44+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/images/contract.20830630.houserent.NiceNext.Kirtipur.page1.jpg",
+      "folder": "images",
+      "name": "contract.20830630.houserent.NiceNext.Kirtipur.page1.jpg",
+      "extension": "jpg",
+      "size": 3309558,
+      "updatedAt": "2026-12-02T21:25:41+05:45",
+      "uploadedAt": "2026-12-02T21:25:41+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/images/contract.20830630.houserent.NiceNext.Kirtipur.page2.jpg",
+      "folder": "images",
+      "name": "contract.20830630.houserent.NiceNext.Kirtipur.page2.jpg",
+      "extension": "jpg",
+      "size": 3854844,
+      "updatedAt": "2026-12-02T21:25:41+05:45",
+      "uploadedAt": "2026-12-02T21:25:41+05:45",
       "remarks": ""
     },
     {
