@@ -1,5 +1,5 @@
 window.RAYA_INDEX = {
-  "generatedAt": "2026-12-03T03:45:30.538513+00:00",
+  "generatedAt": "2026-12-03T04:41:08.443347+00:00",
   "files": [
     {
       "path": "Files/docs/contract_CAAN_Oriental_Hotel_TIA.docx",
@@ -129,6 +129,16 @@ window.RAYA_INDEX = {
       "size": 17227336,
       "updatedAt": "2026-11-28T14:38:44+05:45",
       "uploadedAt": "2026-11-28T14:38:44+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/pdf/contractpaper.webdevelopment.dn52.20830319..pdf",
+      "folder": "pdf",
+      "name": "contractpaper.webdevelopment.dn52.20830319..pdf",
+      "extension": "pdf",
+      "size": 7350817,
+      "updatedAt": "2026-12-03T10:25:52+05:45",
+      "uploadedAt": "2026-12-03T10:25:52+05:45",
       "remarks": ""
     },
     {
