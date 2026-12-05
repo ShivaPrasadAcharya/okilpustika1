@@ -1,5 +1,5 @@
 window.RAYA_INDEX = {
-  "generatedAt": "2026-12-03T04:41:08.443347+00:00",
+  "generatedAt": "2026-12-05T17:32:11.802032+00:00",
   "files": [
     {
       "path": "Files/docs/contract_CAAN_Oriental_Hotel_TIA.docx",
@@ -99,6 +99,16 @@ window.RAYA_INDEX = {
       "size": 840720,
       "updatedAt": "2026-11-28T15:22:09+05:45",
       "uploadedAt": "2026-11-28T15:22:09+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/images/फैसलाको जनकारी मापोका गराइदिन निवेदन.jpg",
+      "folder": "images",
+      "name": "फैसलाको जनकारी मापोका गराइदिन निवेदन.jpg",
+      "extension": "jpg",
+      "size": 838047,
+      "updatedAt": "2026-12-05T23:16:57+05:45",
+      "uploadedAt": "2026-12-05T23:16:57+05:45",
       "remarks": ""
     },
     {
