@@ -1,5 +1,5 @@
 window.RAYA_INDEX = {
-  "generatedAt": "2026-12-05T17:32:11.802032+00:00",
+  "generatedAt": "2026-12-06T07:33:30.708870+00:00",
   "files": [
     {
       "path": "Files/docs/contract_CAAN_Oriental_Hotel_TIA.docx",
@@ -189,6 +189,16 @@ window.RAYA_INDEX = {
       "size": 789266,
       "updatedAt": "2026-11-28T14:38:44+05:45",
       "uploadedAt": "2026-11-28T14:38:44+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/pdf/दशीको सामान फिर्ता पाउँ भन्ने निवेदन.pdf",
+      "folder": "pdf",
+      "name": "दशीको सामान फिर्ता पाउँ भन्ने निवेदन.pdf",
+      "extension": "pdf",
+      "size": 1561010,
+      "updatedAt": "2026-12-06T13:18:18+05:45",
+      "uploadedAt": "2026-12-06T13:18:18+05:45",
       "remarks": ""
     },
     {
