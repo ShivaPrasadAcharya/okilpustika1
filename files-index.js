@@ -1,5 +1,5 @@
 window.RAYA_INDEX = {
-  "generatedAt": "2026-12-15T12:26:14.526642+00:00",
+  "generatedAt": "2026-12-15T12:30:49.135841+00:00",
   "files": [
     {
       "path": "Files/docs/contract.20830630.houserent.linesquaremall.docx",
@@ -59,6 +59,16 @@ window.RAYA_INDEX = {
       "size": 196847,
       "updatedAt": "2026-12-03T09:30:16+05:45",
       "uploadedAt": "2026-12-03T09:30:16+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/images/contract.20830630.houserent.NiceNext.Kirtipur.page0.jpg",
+      "folder": "images",
+      "name": "contract.20830630.houserent.NiceNext.Kirtipur.page0.jpg",
+      "extension": "jpg",
+      "size": 3473792,
+      "updatedAt": "2026-12-15T18:15:34+05:45",
+      "uploadedAt": "2026-12-15T18:15:34+05:45",
       "remarks": ""
     },
     {
