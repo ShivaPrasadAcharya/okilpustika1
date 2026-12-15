@@ -1,6 +1,16 @@
 window.RAYA_INDEX = {
-  "generatedAt": "2026-12-06T07:33:30.708870+00:00",
+  "generatedAt": "2026-12-15T12:26:14.526642+00:00",
   "files": [
+    {
+      "path": "Files/docs/contract.20830630.houserent.linesquaremall.docx",
+      "folder": "docs",
+      "name": "contract.20830630.houserent.linesquaremall.docx",
+      "extension": "docx",
+      "size": 34786,
+      "updatedAt": "2026-12-15T18:10:56+05:45",
+      "uploadedAt": "2026-12-15T18:10:56+05:45",
+      "remarks": ""
+    },
     {
       "path": "Files/docs/contract_CAAN_Oriental_Hotel_TIA.docx",
       "folder": "docs",
