@@ -1,6 +1,26 @@
 window.RAYA_INDEX = {
-  "generatedAt": "2026-12-15T12:30:49.135841+00:00",
+  "generatedAt": "2026-12-27T13:47:22.646734+00:00",
   "files": [
+    {
+      "path": "Files/docs/Gharbahal-Samjhautapatra-Korean_final, dec27.docx",
+      "folder": "docs",
+      "name": "Gharbahal-Samjhautapatra-Korean_final, dec27.docx",
+      "extension": "docx",
+      "size": 43245,
+      "updatedAt": "2026-12-27T19:32:03+05:45",
+      "uploadedAt": "2026-12-27T19:32:03+05:45",
+      "remarks": ""
+    },
+    {
+      "path": "Files/docs/Gharbahal-Samjhautapatra-Korean_final, dec27.pdf",
+      "folder": "docs",
+      "name": "Gharbahal-Samjhautapatra-Korean_final, dec27.pdf",
+      "extension": "pdf",
+      "size": 835024,
+      "updatedAt": "2026-12-27T19:32:03+05:45",
+      "uploadedAt": "2026-12-27T19:32:03+05:45",
+      "remarks": ""
+    },
     {
       "path": "Files/docs/contract.20830630.houserent.linesquaremall.docx",
       "folder": "docs",
